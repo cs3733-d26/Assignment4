@@ -50,7 +50,7 @@ MMMMDCCCC = 4900
 3. O can only appear once and by itself.
 4. Numbers are represented by the letters from the greatest magnitude down to the least magnitude. In other words, the letter X would never appear before the letters M, D, C or L. The letter C would never appear before M or D. The letters are summed together to determine the value.
 5. Bumblor numbers are case sensitive. 
-6. The range of numbers that can be represented by Bumblor numerals are the integers from 0 to 4999. Arabic number inputs outside of that range will throw an Error("Out of Range").
+6. The range of numbers that can be represented by Bumblor numerals are the integers from 0 to 4999. Arabic number inputs outside of that range will throw an Error("Out of Bounds").
 7. The following situations will throw an Error("Malformed Number") when taking a string input indicating a Bumblor input including, but not limited to, the following below:
    1. Violating the rules above
    2. Leading spaces, trailing spaces, and spaces in the middle of the number 
